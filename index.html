@@ -38,7 +38,7 @@
         }
 
         a {
-            transition: 0.3s ease;
+            transition: all 0.3s ease;
         }
 
         /* NAVIGATION */
@@ -146,7 +146,7 @@
             box-shadow: 0 12px 35px rgba(10, 25, 45, 0.25);
         }
 
-        /* BUTTONS */
+        /* GENERAL BUTTONS */
         .button-group {
             display: flex;
             flex-wrap: wrap;
@@ -164,12 +164,17 @@
             font-size: 13px;
             font-weight: bold;
             border: 1px solid var(--primary);
+            transition: all 0.25s ease;
         }
 
         .btn:hover {
             background: var(--blue);
             border-color: var(--blue);
             transform: translateY(-2px);
+        }
+
+        .btn:active {
+            transform: translateY(0);
         }
 
         .btn.outline {
@@ -181,6 +186,35 @@
         .btn.outline:hover {
             background: white;
             color: var(--navy);
+        }
+
+        /* CV BUTTON COLORS */
+        .hero .btn.outline,
+        .cv-section .btn,
+        .cv-section .btn.outline {
+            background: #25476A;
+            color: #FFFFFF;
+            border: 1px solid #527A9D;
+            transition: all 0.25s ease;
+        }
+
+        .hero .btn.outline:hover,
+        .cv-section .btn:hover,
+        .cv-section .btn.outline:hover {
+            background: #527A9D;
+            color: #FFFFFF;
+            border-color: #527A9D;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.18);
+        }
+
+        .hero .btn.outline:active,
+        .cv-section .btn:active,
+        .cv-section .btn.outline:active {
+            background: #10243D;
+            border-color: #10243D;
+            transform: translateY(0);
+            box-shadow: none;
         }
 
         /* GENERAL SECTIONS */
@@ -226,7 +260,7 @@
             margin-bottom: 15px;
         }
 
-        /* ABOUT INFO BUTTON CARDS */
+        /* ABOUT INFO CARDS */
         .info {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
@@ -271,7 +305,7 @@
             color: #FFFFFF;
         }
 
-        /* EXPERIENCE & GENERAL CARDS */
+        /* GENERAL CARDS */
         .card {
             background: white;
             padding: 23px;
@@ -345,7 +379,7 @@
             flex-grow: 1;
         }
 
-        /* CV DOWNLOAD */
+        /* CV SECTION */
         .cv-section {
             background: linear-gradient(135deg, #142D4E, #315D85);
             color: white;
@@ -510,15 +544,17 @@
                         View My Projects
                     </a>
 
-                    <a href="CV-Krisnia-QA.pdf"
+                    <a href="https://krisniasiahaan.github.io/Profil_Krisnia/CV-Krisnia-QA.pdf"
                        class="btn outline"
-                       download>
+                       target="_blank"
+                       rel="noopener noreferrer">
                         Download CV - QA
                     </a>
 
-                    <a href="CV-Krisnia-Data-Analyst.pdf"
+                    <a href="https://krisniasiahaan.github.io/Profil_Krisnia/CV-Krisnia-Data-Analyst.pdf"
                        class="btn outline"
-                       download>
+                       target="_blank"
+                       rel="noopener noreferrer">
                         Download CV - Data Analyst
                     </a>
 
@@ -661,7 +697,6 @@
         <h2 class="section-title">Technical Skills</h2>
 
         <div class="skill-category">
-
             <h3>Quality Assurance & Software Testing</h3>
 
             <div class="skill-list">
@@ -678,11 +713,9 @@
                 <span class="skill">Postman</span>
                 <span class="skill">Katalon (Basic)</span>
             </div>
-
         </div>
 
         <div class="skill-category">
-
             <h3>Testing & Project Documentation</h3>
 
             <div class="skill-list">
@@ -700,11 +733,9 @@
                 <span class="skill">Microsoft PowerPoint</span>
                 <span class="skill">Trello</span>
             </div>
-
         </div>
 
         <div class="skill-category">
-
             <h3>Data Analysis & Visualization</h3>
 
             <div class="skill-list">
@@ -717,11 +748,9 @@
                 <span class="skill">Power BI</span>
                 <span class="skill">Tableau</span>
             </div>
-
         </div>
 
         <div class="skill-category">
-
             <h3>Programming & Other Tools</h3>
 
             <div class="skill-list">
@@ -730,7 +759,6 @@
                 <span class="skill">Laravel</span>
                 <span class="skill">GitHub</span>
             </div>
-
         </div>
 
     </section>
@@ -749,7 +777,6 @@
 
             <div class="card">
                 <h3>QA Testing Portfolio</h3>
-
                 <p>
                     A collection of software testing documentation
                     covering manual testing, API testing, database
@@ -759,7 +786,6 @@
 
             <div class="card">
                 <h3>Healthcare Segmentation</h3>
-
                 <p>
                     An academic data analysis project using
                     K-Means clustering and Principal Component
@@ -769,7 +795,6 @@
 
             <div class="card">
                 <h3>Global Healthcare ROI Dashboard</h3>
-
                 <p>
                     A data visualization project using Tableau
                     to explore healthcare return on investment
@@ -779,7 +804,6 @@
 
             <div class="card">
                 <h3>Del Corner Cafe</h3>
-
                 <p>
                     An academic web application for equipment
                     borrowing management developed using Laravel.
@@ -789,7 +813,6 @@
 
             <div class="card">
                 <h3>AI Chatbot HKBP</h3>
-
                 <p>
                     An academic project involving an AI chatbot
                     concept, requirements exploration, and
@@ -799,7 +822,6 @@
 
             <div class="card">
                 <h3>Customer Discovery Research</h3>
-
                 <p>
                     Undergraduate research exploring the role
                     of Generative AI in Customer Discovery
@@ -824,15 +846,17 @@
 
         <div class="button-group">
 
-            <a href="CV-Krisnia-QA.pdf"
+            <a href="https://krisniasiahaan.github.io/Profil_Krisnia/CV-Krisnia-QA.pdf"
                class="btn"
-               download>
+               target="_blank"
+               rel="noopener noreferrer">
                 Download CV - Quality Assurance
             </a>
 
-            <a href="CV-Krisnia-Data-Analyst.pdf"
+            <a href="https://krisniasiahaan.github.io/Profil_Krisnia/CV-Krisnia-Data-Analyst.pdf"
                class="btn outline"
-               download>
+               target="_blank"
+               rel="noopener noreferrer">
                 Download CV - Data Analyst
             </a>
 
@@ -848,106 +872,59 @@
         </h2>
 
         <div class="card">
-
             <h3>Institut Teknologi Del</h3>
-
             <p>Bachelor of Information Systems</p>
-
-            <div class="date">
-                2022 – 2026
-            </div>
-
+            <div class="date">2022 – 2026</div>
         </div>
 
         <div class="card">
-
             <h3>Associate Data Scientist (Ilmuwan Data Muda)</h3>
-
             <p>National Professional Certification Agency (BNSP)</p>
-
-            <div class="date">
-                December 2025 – December 2028
-            </div>
-
+            <div class="date">December 2025 – December 2028</div>
         </div>
 
         <div class="card">
-
             <h3>SQL (Intermediate)</h3>
-
             <p>HackerRank</p>
-
-            <div class="date">
-                January 2026
-            </div>
-
+            <div class="date">January 2026</div>
         </div>
 
         <div class="card">
-
             <h3>Data Science Introduction</h3>
-
             <p>MySkill</p>
-
         </div>
 
         <div class="card">
-
             <h3>Applied Statistics</h3>
-
             <p>MySkill</p>
-
         </div>
 
         <div class="card">
-
             <h3>Data Analyst Fundamentals</h3>
-
             <p>MySkill</p>
-
         </div>
 
         <div class="card">
-
             <h3>Gemini for Works – Data Implementor & Technical Implementor</h3>
-
             <p>Kihajar.id</p>
-
-            <div class="date">
-                Issued October 2026
-            </div>
-
+            <div class="date">Issued October 2026</div>
         </div>
 
         <div class="card">
-
             <h3>Presenter – 4th International Student Conference 2025</h3>
-
             <p>Universitas Bhinneka Nusantara (UBHINUS)</p>
-
-            <div class="date">
-                Issued December 2025
-            </div>
-
+            <div class="date">Issued December 2025</div>
             <p>
                 Credential ID:
                 1035a/KGKP.10/UBHINUS/XII/2025
             </p>
-
         </div>
 
         <div class="card">
-
             <h3>TOEFL ITP – Level 1 Certificate of Achievement</h3>
-
             <p>Score: 520</p>
-
             <p>Test Organizer: Institut Teknologi Del</p>
-
-            <div class="date">
-                July 2, 2026
-            </div>
-
+            <div class="date">July 2, 2026</div>
         </div>
 
     </section>
@@ -966,7 +943,7 @@
         <div class="button-group">
 
             <a class="btn"
-               href="mailto:krisniacalysta@gmail.com">
+               href="mailto:krisniacalysta@gmail.com?subject=Portfolio%20Inquiry">
                 Email Me
             </a>
 
@@ -990,15 +967,12 @@
 
     <!-- FOOTER -->
     <footer>
-
         <p>
             © 2026 Krisnia Calysta Siahaan. All Rights Reserved.
         </p>
-
         <p>
             Built with passion for technology and continuous learning.
         </p>
-
     </footer>
 
 </body>
