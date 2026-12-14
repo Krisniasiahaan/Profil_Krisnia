@@ -49,7 +49,7 @@
         }
 
         a {
-            transition: all 0.3s ease;
+            transition: color 0.2s ease;
         }
 
         /* NAVIGATION */
@@ -98,11 +98,11 @@
             color: var(--primary);
         }
 
-        /* THREE DOT MENU BUTTON */
+        /* THREE DOT MENU */
         .menu-toggle {
             display: none;
-            width: 42px;
-            height: 42px;
+            width: 44px;
+            height: 44px;
             border: 1px solid var(--border);
             border-radius: 10px;
             background: var(--light);
@@ -112,11 +112,10 @@
             cursor: pointer;
             align-items: center;
             justify-content: center;
-            transition: 0.3s;
         }
 
-        .menu-toggle:hover {
-            background: #E1EBF4;
+        .menu-toggle:active {
+            background: #DCE5EE;
         }
 
         .menu-toggle:focus-visible {
@@ -205,39 +204,44 @@
 
         .btn {
             display: inline-block;
-            background: var(--primary);
-            color: white;
+            background: #527A9D;
+            color: #FFFFFF;
             padding: 12px 20px;
             text-decoration: none;
             border-radius: 8px;
             font-size: 13px;
             font-weight: bold;
-            border: 1px solid var(--primary);
+            border: 1px solid #527A9D;
             text-align: center;
-            transition: all 0.25s ease;
+            transition: background-color 0.15s ease,
+                        border-color 0.15s ease,
+                        transform 0.15s ease;
         }
 
+        /* Warna tetap saat kursor diarahkan */
         .btn:hover {
-            background: var(--blue);
-            border-color: var(--blue);
-            transform: translateY(-2px);
+            background: #527A9D;
+            border-color: #527A9D;
+            color: #FFFFFF;
+            transform: none;
+            box-shadow: none;
         }
 
+        /* Warna berubah hanya saat tombol ditekan */
         .btn:active {
-            transform: translateY(0);
+            background: #142D4E;
+            border-color: #142D4E;
+            color: #FFFFFF;
+            transform: scale(0.97);
+            box-shadow: none;
         }
 
-        .btn.outline {
-            background: transparent;
-            border: 1px solid #DCE8F2;
-            color: white;
+        .btn:focus-visible {
+            outline: 3px solid #AFC7DD;
+            outline-offset: 3px;
         }
 
-        .btn.outline:hover {
-            background: white;
-            color: var(--navy);
-        }
-
+        /* HERO AND CV BUTTON COLORS */
         .hero .btn.outline,
         .cv-section .btn,
         .cv-section .btn.outline {
@@ -249,11 +253,11 @@
         .hero .btn.outline:hover,
         .cv-section .btn:hover,
         .cv-section .btn.outline:hover {
-            background: #527A9D;
+            background: #25476A;
             color: #FFFFFF;
             border-color: #527A9D;
-            transform: translateY(-3px);
-            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.18);
+            transform: none;
+            box-shadow: none;
         }
 
         .hero .btn.outline:active,
@@ -261,7 +265,8 @@
         .cv-section .btn.outline:active {
             background: #10243D;
             border-color: #10243D;
-            transform: translateY(0);
+            color: #FFFFFF;
+            transform: scale(0.97);
             box-shadow: none;
         }
 
@@ -524,7 +529,9 @@
                 position: absolute;
                 top: calc(100% + 13px);
                 right: 0;
-                width: min(260px, 85vw);
+                width: min(280px, 85vw);
+                max-height: min(70vh, 500px);
+                overflow-y: auto;
                 background: #FFFFFF;
                 border: 1px solid var(--border);
                 border-radius: 14px;
@@ -780,13 +787,9 @@
 
             <div class="hero-content">
 
-                <span class="tag">
-                    Hi everyone 👋, I am
-                </span>
+                <span class="tag">Hi everyone 👋, I am</span>
 
-                <h1>
-                    Krisnia Calysta Siahaan.
-                </h1>
+                <h1>Krisnia Calysta Siahaan.</h1>
 
                 <h2>
                     Manual Testing | Quality Assurance | Software Testing | Data Analysis
@@ -905,9 +908,7 @@
 
         <div class="card">
 
-            <h3>
-                PMO Intern – Data Analysis & Application Support
-            </h3>
+            <h3>PMO Intern – Data Analysis & Application Support</h3>
 
             <div class="date">
                 PT Dayamitra Telekomunikasi Tbk (Mitratel)
@@ -1103,9 +1104,7 @@
     <!-- EDUCATION & CERTIFICATIONS -->
     <section class="certifications" id="certifications">
 
-        <h2 class="section-title">
-            Education & Certifications
-        </h2>
+        <h2 class="section-title">Education & Certifications</h2>
 
         <div class="card">
             <h3>Institut Teknologi Del</h3>
@@ -1203,13 +1202,8 @@
 
     <!-- FOOTER -->
     <footer>
-        <p>
-            © 2026 Krisnia Calysta Siahaan. All Rights Reserved.
-        </p>
-
-        <p>
-            Built with passion for technology and continuous learning.
-        </p>
+        <p>© 2026 Krisnia Calysta Siahaan. All Rights Reserved.</p>
+        <p>Built with passion for technology and continuous learning.</p>
     </footer>
 
     <!-- NAVIGATION SCRIPT -->
@@ -1255,6 +1249,7 @@
                 navMenu.classList.remove("active");
                 menuToggle.setAttribute("aria-expanded", "false");
                 menuToggle.setAttribute("aria-label", "Open navigation menu");
+                menuToggle.focus();
             }
         });
     </script>
