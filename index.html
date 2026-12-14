@@ -12,20 +12,20 @@
 
     <style>
         :root {
-            --navy: #76546F;
-            --blue: #98718D;
-            --primary: #B77D91;
-            --light: #FAF4EC;
+            --navy: #142D4E;
+            --blue: #25476A;
+            --primary: #527A9D;
+            --light: #F4F7FA;
             --white: #FFFFFF;
-            --text: #514650;
-            --muted: #897D85;
-            --border: #E9DCE3;
-            --pink: #F5E5EA;
-            --lavender: #E9DCEB;
-            --cream: #FAF4EC;
-            --sage: #EAF0EB;
-            --rose: #B77D91;
-            --dark-mauve: #63475F;
+            --text: #263648;
+            --muted: #718096;
+            --border: #DCE5EE;
+            --pink: #E8F0F7;
+            --lavender: #DCE8F2;
+            --cream: #F4F7FA;
+            --sage: #E6EEF5;
+            --rose: #527A9D;
+            --dark-mauve: #10243D;
         }
 
         * {
@@ -48,7 +48,7 @@
 
         /* NAVIGATION */
         nav {
-            background: var(--lavender);
+            background: var(--white);
             padding: 18px 8%;
             display: flex;
             justify-content: space-between;
@@ -56,7 +56,7 @@
             position: sticky;
             top: 0;
             z-index: 100;
-            box-shadow: 0 3px 15px rgba(80, 55, 75, 0.08);
+            box-shadow: 0 3px 15px rgba(20, 45, 78, 0.08);
         }
 
         .logo {
@@ -91,7 +91,7 @@
 
         /* HERO */
         .hero {
-            background: linear-gradient(135deg, #76546F, #A77F98);
+            background: linear-gradient(135deg, #142D4E, #315D85);
             color: white;
             min-height: 570px;
             display: flex;
@@ -113,13 +113,13 @@
 
         .tag {
             display: inline-block;
-            background: rgba(255, 255, 255, 0.17);
+            background: rgba(255, 255, 255, 0.12);
             color: white;
             padding: 7px 14px;
             border-radius: 20px;
             font-size: 12px;
             letter-spacing: 1px;
-            border: 1px solid rgba(255,255,255,0.2);
+            border: 1px solid rgba(255,255,255,0.25);
         }
 
         .hero h1 {
@@ -130,14 +130,14 @@
         }
 
         .hero h2 {
-            color: #F8DCE7;
+            color: #DCE8F2;
             font-size: 22px;
             font-weight: normal;
         }
 
         .hero p {
             max-width: 650px;
-            color: #F5EAF0;
+            color: #E8F0F7;
             margin: 18px 0 25px;
         }
 
@@ -147,8 +147,8 @@
             object-fit: cover;
             object-position: center;
             border-radius: 18px;
-            border: 4px solid #EBCBD8;
-            box-shadow: 0 12px 35px rgba(50,30,50,0.22);
+            border: 4px solid #DCE8F2;
+            box-shadow: 0 12px 35px rgba(10, 25, 45, 0.25);
         }
 
         /* BUTTONS */
@@ -161,25 +161,25 @@
 
         .btn {
             display: inline-block;
-            background: var(--rose);
+            background: var(--primary);
             color: white;
             padding: 12px 20px;
             text-decoration: none;
             border-radius: 8px;
             font-size: 13px;
             font-weight: bold;
-            border: 1px solid var(--rose);
+            border: 1px solid var(--primary);
         }
 
         .btn:hover {
-            background: #9D667F;
-            border-color: #9D667F;
+            background: var(--blue);
+            border-color: var(--blue);
             transform: translateY(-2px);
         }
 
         .btn.outline {
             background: transparent;
-            border: 1px solid #F8E5ED;
+            border: 1px solid #DCE8F2;
             color: white;
         }
 
@@ -202,27 +202,27 @@
         }
 
         .about {
-            background: #FFFAF7;
+            background: #FFFFFF;
         }
 
         .experience {
-            background: #F2EAF1;
+            background: #EAF1F7;
         }
 
         .skills {
-            background: #FAF4EC;
+            background: #F4F7FA;
         }
 
         .projects {
-            background: #F5E5EA;
+            background: #E4EDF5;
         }
 
         .certifications {
-            background: #F8F1F4;
+            background: #F8FAFC;
         }
 
         .contact {
-            background: #F1E7EF;
+            background: #EAF1F7;
             text-align: center;
         }
 
@@ -244,7 +244,7 @@
             padding: 23px;
             border-radius: 13px;
             border: 1px solid var(--border);
-            box-shadow: 0 5px 18px rgba(100,70,90,0.06);
+            box-shadow: 0 5px 18px rgba(20, 45, 78, 0.06);
         }
 
         .info-card h3 {
@@ -269,7 +269,7 @@
         }
 
         .date {
-            color: #B07791;
+            color: var(--primary);
             font-size: 14px;
             margin-bottom: 13px;
         }
@@ -300,9 +300,9 @@
         }
 
         .skill {
-            background: #E9DCEB;
-            color: #76546F;
-            border: 1px solid #E0CEDF;
+            background: #E1EBF4;
+            color: #25476A;
+            border: 1px solid #CFDDEB;
             padding: 9px 16px;
             border-radius: 20px;
             font-size: 13px;
@@ -328,20 +328,20 @@
         }
 
         .project-link {
-            color: #A66F87;
+            color: var(--primary);
             font-weight: bold;
             text-decoration: none;
             font-size: 14px;
         }
 
         .project-link:hover {
-            color: var(--primary);
+            color: var(--navy);
             text-decoration: underline;
         }
 
         /* CV DOWNLOAD */
         .cv-section {
-            background: linear-gradient(135deg, #76546F, #A77F98);
+            background: linear-gradient(135deg, #142D4E, #315D85);
             color: white;
             text-align: center;
         }
@@ -351,7 +351,7 @@
         }
 
         .cv-section p {
-            color: #F8EAF0;
+            color: #E8F0F7;
             max-width: 650px;
             margin: 0 auto 20px;
         }
@@ -377,7 +377,7 @@
         /* FOOTER */
         footer {
             background: var(--dark-mauve);
-            color: #F8EAF0;
+            color: #E8F0F7;
             text-align: center;
             padding: 24px;
             font-size: 13px;
@@ -448,7 +448,7 @@
 
     <!-- NAVIGATION -->
     <nav>
-        <div class="logo">NIA.</div>
+        <div class="logo">KRISNIA.</div>
 
         <ul>
             <li><a href="#home">Home</a></li>
@@ -702,13 +702,6 @@
                     manual testing, API testing, database testing,
                     and UAT documentation.
                 </p>
-
-                <a class="project-link"
-                   href="https://github.com/Krisniasiahaan/QA-Testing-Portfolio"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    View Project →
-                </a>
             </div>
 
             <div class="card">
