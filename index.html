@@ -13,14 +13,18 @@
 
     <style>
         :root {
-            --navy: #101d35;
-            --blue: #315b91;
-            --primary: #477bb8;
-            --light: #f5f7fb;
-            --white: #ffffff;
-            --text: #263449;
-            --muted: #718096;
-            --border: #e5eaf1;
+            --navy: #66566B;
+            --blue: #987B9E;
+            --primary: #B58AA8;
+            --light: #F7F1F5;
+            --white: #FFFFFF;
+            --text: #554B5C;
+            --muted: #877C8A;
+            --border: #E9DDE8;
+            --pink: #FCEEF2;
+            --lavender: #F1EAF5;
+            --cream: #FFF8F0;
+            --sage: #EEF4F0;
         }
 
         * {
@@ -43,7 +47,7 @@
 
         /* NAVIGATION */
         nav {
-            background: var(--navy);
+            background: var(--lavender);
             padding: 18px 8%;
             display: flex;
             justify-content: space-between;
@@ -51,10 +55,11 @@
             position: sticky;
             top: 0;
             z-index: 100;
+            box-shadow: 0 2px 12px rgba(100, 75, 105, 0.06);
         }
 
         .logo {
-            color: white;
+            color: var(--navy);
             font-size: 23px;
             font-weight: bold;
             letter-spacing: 1px;
@@ -68,13 +73,13 @@
         }
 
         nav a {
-            color: white;
+            color: var(--text);
             text-decoration: none;
             font-size: 13px;
         }
 
         nav a:hover {
-            color: #9ec5ff;
+            color: var(--primary);
         }
 
         section {
@@ -84,8 +89,8 @@
 
         /* HERO */
         .hero {
-            background: var(--navy);
-            color: white;
+            background: var(--pink);
+            color: var(--text);
             min-height: 530px;
             display: flex;
             justify-content: center;
@@ -106,8 +111,8 @@
 
         .tag {
             display: inline-block;
-            background: #243a5c;
-            color: #b9d8ff;
+            background: #F3DDE8;
+            color: #805F78;
             padding: 7px 14px;
             border-radius: 20px;
             font-size: 12px;
@@ -115,20 +120,21 @@
         }
 
         .hero h1 {
+            color: var(--navy);
             font-size: clamp(34px, 5vw, 54px);
             line-height: 1.2;
             margin: 18px 0;
         }
 
         .hero h2 {
-            color: #9ec5ff;
+            color: #A47798;
             font-size: 22px;
             font-weight: normal;
         }
 
         .hero p {
             max-width: 650px;
-            color: #d3dceb;
+            color: #766A78;
             margin: 18px 0 25px;
         }
 
@@ -138,8 +144,8 @@
             object-fit: cover;
             object-position: center;
             border-radius: 18px;
-            border: 4px solid #477bb8;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+            border: 4px solid #D6B8D0;
+            box-shadow: 0 10px 30px rgba(130, 95, 125, 0.15);
         }
 
         /* BUTTONS */
@@ -163,20 +169,20 @@
         }
 
         .btn:hover {
-            background: #6093ce;
-            border-color: #6093ce;
+            background: #A47798;
+            border-color: #A47798;
             transform: translateY(-2px);
         }
 
         .btn.outline {
             background: transparent;
-            border: 1px solid white;
-            color: white;
+            border: 1px solid #A47798;
+            color: #805F78;
         }
 
         .btn.outline:hover {
-            background: white;
-            color: var(--navy);
+            background: #A47798;
+            color: white;
         }
 
         /* GENERAL SECTIONS */
@@ -192,10 +198,16 @@
             margin-bottom: 25px;
         }
 
-        .about,
-        .skills,
+        .about {
+            background: #FFFAFC;
+        }
+
+        .skills {
+            background: var(--cream);
+        }
+
         .contact {
-            background: white;
+            background: #FDF1F3;
         }
 
         .about p {
@@ -216,6 +228,7 @@
             padding: 23px;
             border-radius: 10px;
             border: 1px solid var(--border);
+            box-shadow: 0 4px 14px rgba(100, 75, 105, 0.04);
         }
 
         .info-card h3 {
@@ -230,10 +243,16 @@
         }
 
         /* EXPERIENCE */
-        .experience,
-        .projects,
+        .experience {
+            background: var(--lavender);
+        }
+
+        .projects {
+            background: var(--sage);
+        }
+
         .certifications {
-            background: var(--light);
+            background: var(--cream);
         }
 
         .card {
@@ -277,8 +296,8 @@
         }
 
         .skill {
-            background: #eaf1fa;
-            color: #254d7d;
+            background: #F1EAF5;
+            color: #735D7C;
             padding: 9px 16px;
             border-radius: 6px;
             font-size: 13px;
@@ -304,7 +323,7 @@
         }
 
         .project-link {
-            color: var(--blue);
+            color: #987B9E;
             font-weight: bold;
             text-decoration: none;
             font-size: 14px;
@@ -317,17 +336,17 @@
 
         /* CV DOWNLOAD */
         .cv-section {
-            background: var(--navy);
-            color: white;
+            background: #F1EAF5;
+            color: var(--text);
             text-align: center;
         }
 
         .cv-section .section-title {
-            color: white;
+            color: var(--navy);
         }
 
         .cv-section p {
-            color: #d3dceb;
+            color: #766A78;
             max-width: 650px;
             margin: 0 auto 20px;
         }
@@ -356,8 +375,8 @@
 
         /* FOOTER */
         footer {
-            background: var(--navy);
-            color: #cbd5e1;
+            background: var(--lavender);
+            color: #66536B;
             text-align: center;
             padding: 24px;
             font-size: 13px;
@@ -494,7 +513,7 @@
 
             <!-- PROFILE PHOTO -->
             <img
-                src="profile.jpeg"
+                src="Profil.jpeg"
                 alt="Krisnia Calysta Siahaan"
                 class="profile-photo"
             >
