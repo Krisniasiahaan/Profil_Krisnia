@@ -5,9 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Krisnia Calysta Siahaan's portfolio showcasing her interests and experience in Manual Testing, Quality Assurance, Testing Documentation, and Data Analysis.">
+    <meta name="description" content="Krisnia Calysta Siahaan's portfolio showcasing her experience in Quality Assurance, Manual Testing, Software Testing, and Data Analysis.">
     <meta name="author" content="Krisnia Calysta Siahaan">
-    <meta name="theme-color" content="#142D4E">
 
     <title>Krisnia Calysta Siahaan | Portfolio</title>
 
@@ -31,209 +30,130 @@
             scroll-behavior: smooth;
         }
 
-        html {
-            scroll-padding-top: 90px;
-        }
-
         body {
             font-family: Arial, Helvetica, sans-serif;
-            background: var(--light);
+            background: var(--white);
             color: var(--text);
             line-height: 1.7;
-            overflow-x: hidden;
-        }
-
-        img {
-            max-width: 100%;
-            display: block;
         }
 
         a {
-            transition: color 0.2s ease;
+            color: inherit;
         }
 
-        /* NAVIGATION */
+        section {
+            padding: 85px 8%;
+            scroll-margin-top: 75px;
+        }
+
+        .section-title {
+            color: var(--navy);
+            font-size: 30px;
+            margin-bottom: 35px;
+            text-align: center;
+        }
+
+        .section-subtitle {
+            color: var(--muted);
+            text-align: center;
+            margin-top: -25px;
+            margin-bottom: 35px;
+        }
+
+        /* NAVBAR */
+
         nav {
-            background: var(--white);
-            padding: 16px 8%;
             position: sticky;
             top: 0;
             z-index: 1000;
-            box-shadow: 0 3px 15px rgba(20, 45, 78, 0.08);
+            background: var(--white);
+            box-shadow: 0 2px 12px rgba(20, 45, 78, 0.08);
         }
 
         .nav-container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 15px 8%;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            max-width: 1400px;
-            margin: auto;
-            position: relative;
         }
 
         .logo {
             color: var(--navy);
-            font-size: 23px;
+            font-size: 22px;
             font-weight: bold;
-            letter-spacing: 1px;
             text-decoration: none;
-            white-space: nowrap;
+            letter-spacing: 1px;
         }
 
         .nav-menu {
             display: flex;
             align-items: center;
-            gap: 22px;
+            gap: 25px;
             list-style: none;
         }
 
         .nav-menu a {
-            color: var(--text);
             text-decoration: none;
-            font-size: 13px;
+            color: var(--text);
+            font-size: 14px;
             font-weight: 600;
+            transition: color 0.2s ease;
         }
 
         .nav-menu a:hover {
             color: var(--primary);
         }
 
-        /* THREE DOT MENU */
         .menu-toggle {
             display: none;
-            width: 44px;
-            height: 44px;
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            background: var(--light);
+            background: transparent;
+            border: none;
             color: var(--navy);
-            font-size: 29px;
-            line-height: 1;
+            font-size: 30px;
             cursor: pointer;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .menu-toggle:active {
-            background: #DCE5EE;
-        }
-
-        .menu-toggle:focus-visible {
-            outline: 3px solid var(--primary);
-            outline-offset: 3px;
-        }
-
-        section {
-            padding: 80px 10%;
-            scroll-margin-top: 85px;
-        }
-
-        /* HERO */
-        .hero {
-            background: linear-gradient(135deg, #142D4E, #315D85);
-            color: white;
-            min-height: 570px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .hero-container {
-            width: 100%;
-            max-width: 1250px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 50px;
-        }
-
-        .hero-content {
-            flex: 1;
-            min-width: 0;
-        }
-
-        .tag {
-            display: inline-block;
-            background: rgba(255, 255, 255, 0.12);
-            color: white;
-            padding: 7px 14px;
-            border-radius: 20px;
-            font-size: 12px;
-            letter-spacing: 1px;
-            border: 1px solid rgba(255,255,255,0.25);
-        }
-
-        .hero h1 {
-            color: white;
-            font-size: clamp(34px, 5vw, 54px);
-            line-height: 1.2;
-            margin: 18px 0;
-        }
-
-        .hero h2 {
-            color: #DCE8F2;
-            font-size: 22px;
-            font-weight: normal;
-            line-height: 1.5;
-        }
-
-        .hero p {
-            max-width: 650px;
-            color: #E8F0F7;
-            margin: 18px 0 25px;
-        }
-
-        .profile-photo {
-            width: 240px;
-            height: 290px;
-            object-fit: cover;
-            object-position: center;
-            border-radius: 18px;
-            border: 4px solid #DCE8F2;
-            box-shadow: 0 12px 35px rgba(10, 25, 45, 0.25);
-            flex-shrink: 0;
+            line-height: 1;
         }
 
         /* BUTTONS */
+
         .button-group {
             display: flex;
             flex-wrap: wrap;
             gap: 12px;
-            margin-top: 20px;
+            margin-top: 25px;
         }
 
         .btn {
             display: inline-block;
-            background: #527A9D;
-            color: #FFFFFF;
-            padding: 12px 20px;
+            background: var(--primary);
+            color: var(--white);
+            padding: 12px 22px;
             text-decoration: none;
             border-radius: 8px;
             font-size: 13px;
             font-weight: bold;
-            border: 1px solid #527A9D;
+            border: 1px solid var(--primary);
             text-align: center;
-            transition: background-color 0.15s ease,
-                        border-color 0.15s ease,
-                        transform 0.15s ease;
+            transition: background-color 0.2s ease,
+                        border-color 0.2s ease,
+                        transform 0.2s ease,
+                        box-shadow 0.2s ease;
         }
 
-        /* Warna tetap saat kursor diarahkan */
         .btn:hover {
-            background: #527A9D;
-            border-color: #527A9D;
-            color: #FFFFFF;
-            transform: none;
-            box-shadow: none;
+            background: var(--blue);
+            border-color: var(--blue);
+            color: var(--white);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 12px rgba(20, 45, 78, 0.18);
         }
 
-        /* Warna berubah hanya saat tombol ditekan */
         .btn:active {
-            background: #142D4E;
-            border-color: #142D4E;
-            color: #FFFFFF;
+            background: var(--navy);
+            border-color: var(--navy);
             transform: scale(0.97);
-            box-shadow: none;
         }
 
         .btn:focus-visible {
@@ -241,439 +161,400 @@
             outline-offset: 3px;
         }
 
-        /* HERO AND CV BUTTON COLORS */
-        .hero .btn.outline,
-        .cv-section .btn,
-        .cv-section .btn.outline {
-            background: #25476A;
-            color: #FFFFFF;
-            border: 1px solid #527A9D;
+        /* HERO */
+
+        .hero {
+            min-height: 570px;
+            background: linear-gradient(135deg, var(--navy), #315D85);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
         }
 
-        .hero .btn.outline:hover,
-        .cv-section .btn:hover,
-        .cv-section .btn.outline:hover {
-            background: #25476A;
-            color: #FFFFFF;
-            border-color: #527A9D;
-            transform: none;
-            box-shadow: none;
+        .hero-content {
+            flex: 1.5;
         }
 
-        .hero .btn.outline:active,
-        .cv-section .btn:active,
-        .cv-section .btn.outline:active {
-            background: #10243D;
-            border-color: #10243D;
-            color: #FFFFFF;
-            transform: scale(0.97);
-            box-shadow: none;
+        .hero-greeting {
+            font-size: 17px;
+            margin-bottom: 10px;
+            color: #DCEAF5;
         }
 
-        /* GENERAL SECTIONS */
-        .section-title {
-            font-size: 30px;
+        .hero h1 {
+            font-size: 42px;
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .hero h2 {
+            font-size: 19px;
+            font-weight: 500;
+            margin-bottom: 20px;
+            color: #DCEAF5;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #E7EEF5;
+            font-size: 15px;
+        }
+
+        .hero .btn {
+            background: #FFFFFF;
             color: var(--navy);
-            margin-bottom: 28px;
-            line-height: 1.3;
+            border-color: #FFFFFF;
         }
 
-        .section-subtitle {
-            color: var(--muted);
-            margin-top: -18px;
-            margin-bottom: 25px;
+        .hero .btn:hover {
+            background: #DCEAF5;
+            color: var(--navy);
+            border-color: #DCEAF5;
         }
+
+        .hero .btn:active {
+            background: #BFD2E2;
+            border-color: #BFD2E2;
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .profile-photo {
+            width: 270px;
+            height: 320px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 18px;
+            border: 5px solid rgba(255,255,255,0.8);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        /* ABOUT */
 
         .about {
-            background: #FFFFFF;
+            background: var(--light);
         }
 
-        .experience {
-            background: #EAF1F7;
-        }
-
-        .skills {
-            background: #F4F7FA;
-        }
-
-        .projects {
-            background: #E4EDF5;
-        }
-
-        .certifications {
-            background: #F8FAFC;
-        }
-
-        .contact {
-            background: #EAF1F7;
-            text-align: center;
-        }
-
-        .about p {
+        .about-content {
             max-width: 900px;
+            margin: auto;
+            text-align: center;
+            font-size: 16px;
+        }
+
+        /* EXPERIENCE */
+
+        .experience-card {
+            max-width: 900px;
+            margin: auto;
+            padding: 30px;
+            border: 1px solid var(--border);
+            border-left: 5px solid var(--primary);
+            border-radius: 10px;
+            background: var(--white);
+            box-shadow: 0 4px 15px rgba(20,45,78,0.05);
+        }
+
+        .experience-card h3 {
+            color: var(--navy);
+            font-size: 21px;
+        }
+
+        .experience-card h4 {
+            color: var(--primary);
+            margin: 5px 0;
+        }
+
+        .experience-date {
+            color: var(--muted);
+            font-size: 14px;
             margin-bottom: 15px;
         }
 
-        /* ABOUT INFO CARDS */
-        .info {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-            gap: 18px;
-            margin-top: 28px;
-        }
-
-        .info-card {
-            background: linear-gradient(145deg, #FFFFFF, #EAF1F7);
-            padding: 25px;
-            border-radius: 13px;
-            border: 1px solid #CFDDEB;
-            box-shadow: 0 5px 15px rgba(20, 45, 78, 0.12);
-            transition: all 0.3s ease;
-        }
-
-        .info-card:hover {
-            background: linear-gradient(135deg, #142D4E, #315D85);
-            transform: translateY(-6px);
-            box-shadow: 0 12px 25px rgba(20, 45, 78, 0.22);
-            border-color: #527A9D;
-        }
-
-        .info-card h3 {
-            color: #142D4E;
-            font-size: 17px;
-            margin-bottom: 12px;
-            transition: color 0.3s ease;
-        }
-
-        .info-card p {
-            color: #52677D;
-            font-size: 14px;
-            margin: 5px 0;
-            transition: color 0.3s ease;
-        }
-
-        .info-card:hover h3,
-        .info-card:hover p,
-        .info-card:hover strong {
-            color: #FFFFFF;
-        }
-
-        /* GENERAL CARDS */
-        .card {
-            background: white;
-            padding: 23px;
-            border-radius: 13px;
-            border: 1px solid var(--border);
-            box-shadow: 0 5px 18px rgba(20, 45, 78, 0.06);
-            margin-bottom: 18px;
-            min-width: 0;
-        }
-
-        .card h3 {
-            color: var(--navy);
-            margin-bottom: 7px;
-            overflow-wrap: anywhere;
-        }
-
-        .date {
-            color: var(--primary);
-            font-size: 14px;
-            margin-bottom: 13px;
-        }
-
-        .card ul {
+        .experience-card ul {
             padding-left: 20px;
         }
 
-        .card li {
-            margin-bottom: 7px;
+        .experience-card li {
+            margin-bottom: 8px;
         }
 
         /* SKILLS */
-        .skill-category {
-            margin-bottom: 28px;
+
+        .skills {
+            background: var(--light);
         }
 
-        .skill-category h3 {
+        .skills-grid {
+            max-width: 1000px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .skill-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .skill-card h3 {
             color: var(--navy);
-            margin-bottom: 13px;
-            font-size: 17px;
+            margin-bottom: 12px;
+            font-size: 18px;
         }
 
-        .skill-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 11px;
-        }
-
-        .skill {
-            background: #E1EBF4;
-            color: #25476A;
-            border: 1px solid #CFDDEB;
-            padding: 9px 16px;
-            border-radius: 20px;
-            font-size: 13px;
+        .skill-card p {
+            color: var(--muted);
+            font-size: 14px;
         }
 
         /* PROJECTS */
-        .project-grid {
+
+        .projects-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-            gap: 18px;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+            max-width: 1000px;
+            margin: auto;
         }
 
-        .project-grid .card {
-            margin: 0;
-            display: flex;
-            flex-direction: column;
+        .project-card {
+            border: 1px solid var(--border);
+            padding: 25px;
+            border-radius: 10px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
 
-        .project-grid .card p {
+        .project-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(20,45,78,0.08);
+        }
+
+        .project-card h3 {
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+
+        .project-card p {
+            color: var(--muted);
             font-size: 14px;
-            margin: 10px 0 18px;
-            flex-grow: 1;
+            margin-bottom: 15px;
         }
 
-        /* CV SECTION */
+        .project-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .project-link:hover {
+            color: var(--navy);
+            text-decoration: underline;
+        }
+
+        /* CV */
+
         .cv-section {
-            background: linear-gradient(135deg, #142D4E, #315D85);
-            color: white;
+            background: linear-gradient(135deg, var(--navy), #315D85);
+            color: var(--white);
             text-align: center;
         }
 
         .cv-section .section-title {
-            color: white;
-        }
-
-        .cv-section p {
-            color: #E8F0F7;
-            max-width: 650px;
-            margin: 0 auto 20px;
-        }
-
-        .cv-section .button-group {
-            justify-content: center;
-        }
-
-        /* CERTIFICATIONS */
-        .certifications .card {
+            color: var(--white);
             margin-bottom: 15px;
         }
 
-        /* CONTACT */
-        .contact p {
-            margin: 10px 0 20px;
+        .cv-section p {
+            color: #E7EEF5;
+            margin-bottom: 25px;
         }
 
-        .contact .button-group {
+        .cv-buttons {
             justify-content: center;
         }
 
+        .cv-section .btn {
+            background: #FFFFFF;
+            color: var(--navy);
+            border-color: #FFFFFF;
+        }
+
+        .cv-section .btn:hover {
+            background: #DCEAF5;
+            border-color: #DCEAF5;
+        }
+
+        /* EDUCATION */
+
+        .education {
+            background: var(--light);
+        }
+
+        .education-card {
+            max-width: 900px;
+            margin: auto;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 25px;
+        }
+
+        .education-card h3 {
+            color: var(--navy);
+        }
+
+        .education-card p {
+            color: var(--muted);
+            margin-top: 5px;
+        }
+
+        /* CONTACT */
+
+        .contact-content {
+            max-width: 700px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .contact-links a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-links a:hover {
+            color: var(--navy);
+            text-decoration: underline;
+        }
+
         /* FOOTER */
+
         footer {
             background: var(--dark);
-            color: #E8F0F7;
+            color: #DCEAF5;
             text-align: center;
-            padding: 24px;
+            padding: 22px;
             font-size: 13px;
         }
 
-        /* TABLET */
-        @media (max-width: 1000px) and (min-width: 769px) {
-            nav {
-                padding: 16px 5%;
-            }
+        /* RESPONSIVE */
 
+        @media (max-width: 900px) {
             .nav-menu {
-                gap: 13px;
+                gap: 14px;
             }
 
             .nav-menu a {
                 font-size: 12px;
             }
 
-            .hero-container {
-                gap: 30px;
+            .hero h1 {
+                font-size: 34px;
             }
 
-            section {
-                padding-left: 7%;
-                padding-right: 7%;
+            .profile-photo {
+                width: 230px;
+                height: 280px;
             }
         }
 
-        /* MOBILE AND ANDROID */
         @media (max-width: 768px) {
-            html {
-                scroll-padding-top: 75px;
-            }
-
-            nav {
-                padding: 12px 5%;
+            section {
+                padding: 65px 6%;
             }
 
             .nav-container {
-                width: 100%;
-            }
-
-            .logo {
-                font-size: 21px;
+                padding: 13px 6%;
             }
 
             .menu-toggle {
-                display: flex;
+                display: block;
             }
 
             .nav-menu {
                 display: none;
                 position: absolute;
-                top: calc(100% + 13px);
-                right: 0;
-                width: min(280px, 85vw);
-                max-height: min(70vh, 500px);
-                overflow-y: auto;
-                background: #FFFFFF;
-                border: 1px solid var(--border);
-                border-radius: 14px;
-                padding: 9px;
+                top: 65px;
+                right: 6%;
+                width: 210px;
+                background: var(--white);
+                padding: 18px;
+                border-radius: 10px;
+                box-shadow: 0 6px 20px rgba(20,45,78,0.15);
                 flex-direction: column;
-                align-items: stretch;
-                gap: 3px;
-                box-shadow: 0 12px 30px rgba(20, 45, 78, 0.18);
-                animation: menuAppear 0.2s ease;
+                align-items: flex-start;
+                gap: 15px;
             }
 
             .nav-menu.active {
                 display: flex;
             }
 
-            .nav-menu li {
-                width: 100%;
-            }
-
             .nav-menu a {
-                display: flex;
-                align-items: center;
-                padding: 11px 14px;
-                border-radius: 8px;
                 font-size: 14px;
             }
 
-            .nav-menu a:hover {
-                background: #EAF1F7;
-                color: var(--navy);
-            }
-
-            @keyframes menuAppear {
-                from {
-                    opacity: 0;
-                    transform: translateY(-7px);
-                }
-                to {
-                    opacity: 1;
-                    transform: translateY(0);
-                }
-            }
-
-            section {
-                padding: 55px 7%;
-                scroll-margin-top: 75px;
-            }
-
             .hero {
-                min-height: auto;
-                padding-top: 45px;
-                padding-bottom: 55px;
-            }
-
-            .hero-container {
                 flex-direction: column-reverse;
-                align-items: center;
                 text-align: center;
-                gap: 25px;
-            }
-
-            .hero-content {
-                width: 100%;
-            }
-
-            .tag {
-                font-size: 11px;
+                padding-top: 55px;
+                padding-bottom: 60px;
+                gap: 30px;
             }
 
             .hero h1 {
-                font-size: clamp(29px, 7vw, 38px);
-                line-height: 1.25;
-                margin: 15px 0;
+                font-size: 32px;
             }
 
             .hero h2 {
                 font-size: 17px;
-                line-height: 1.5;
             }
 
             .hero p {
-                font-size: 14px;
-                margin: 16px auto 22px;
+                margin: auto;
+            }
+
+            .hero .button-group {
+                justify-content: center;
             }
 
             .profile-photo {
-                width: 175px;
-                height: 210px;
+                width: 210px;
+                height: 250px;
             }
 
-            .button-group {
-                justify-content: center;
-                gap: 10px;
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
             }
 
-            .section-title {
-                font-size: 26px;
-                margin-bottom: 22px;
-            }
-
-            .info {
+            .projects-grid {
                 grid-template-columns: 1fr;
-                gap: 14px;
-            }
-
-            .info-card {
-                padding: 21px;
-            }
-
-            .project-grid {
-                grid-template-columns: 1fr;
-                gap: 15px;
-            }
-
-            .card {
-                padding: 20px;
-            }
-
-            .skill {
-                font-size: 12px;
-                padding: 8px 13px;
-            }
-
-            .cv-section .button-group,
-            .contact .button-group {
-                justify-content: center;
             }
         }
 
-        /* SMALL MOBILE */
-        @media (max-width: 420px) {
-            section {
-                padding: 45px 6%;
-            }
-
-            .hero {
-                padding-top: 35px;
-                padding-bottom: 45px;
-            }
-
+        @media (max-width: 480px) {
             .hero h1 {
-                font-size: 30px;
+                font-size: 28px;
             }
 
             .hero h2 {
@@ -681,69 +562,31 @@
             }
 
             .hero p {
-                font-size: 13px;
-            }
-
-            .profile-photo {
-                width: 155px;
-                height: 185px;
+                font-size: 14px;
             }
 
             .button-group {
                 flex-direction: column;
                 align-items: stretch;
-                width: 100%;
             }
 
             .button-group .btn {
                 width: 100%;
-                padding: 12px 14px;
-                font-size: 12px;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
             }
 
             .section-title {
-                font-size: 24px;
+                font-size: 25px;
             }
 
-            .info-card {
-                padding: 18px;
-            }
-
-            .card {
-                padding: 17px;
-            }
-
-            .card h3 {
-                font-size: 16px;
-            }
-
-            .card p,
-            .card li {
-                font-size: 13px;
-            }
-
-            .date {
-                font-size: 12px;
-            }
-
-            .skill-category h3 {
-                font-size: 15px;
-            }
-
-            footer {
-                padding: 20px 12px;
-                font-size: 11px;
-            }
-        }
-
-        /* ACCESSIBILITY */
-        @media (prefers-reduced-motion: reduce) {
-            *,
-            *::before,
-            *::after {
-                scroll-behavior: auto !important;
-                transition: none !important;
-                animation: none !important;
+            .experience-card,
+            .skill-card,
+            .project-card,
+            .education-card {
+                padding: 20px;
             }
         }
     </style>
@@ -751,19 +594,14 @@
 
 <body>
 
-    <!-- NAVIGATION -->
+    <!-- NAVBAR -->
     <nav>
         <div class="nav-container">
-
             <a href="#home" class="logo">KRISNIA.</a>
 
-            <button
-                class="menu-toggle"
-                id="menuToggle"
-                type="button"
+            <button class="menu-toggle" id="menuToggle"
                 aria-label="Open navigation menu"
-                aria-expanded="false"
-                aria-controls="navMenu">
+                aria-expanded="false">
                 &#8942;
             </button>
 
@@ -773,483 +611,378 @@
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#certifications">Certificates</a></li>
                 <li><a href="#cv">My CV</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-
         </div>
     </nav>
 
-    <!-- HOME -->
+    <!-- HERO -->
     <section class="hero" id="home">
-        <div class="hero-container">
+        <div class="hero-content">
+            <p class="hero-greeting">Hello everyone 👋</p>
 
-            <div class="hero-content">
+            <h1>I'm Krisnia Calysta Siahaan.</h1>
 
-                <span class="tag">Hi everyone 👋, I am</span>
+            <h2>
+                Quality Assurance | Manual Testing | Software Testing | Data Analysis
+            </h2>
 
-                <h1>Krisnia Calysta Siahaan.</h1>
+            <p>
+                An Information Systems graduate with experience in Quality Assurance,
+                Software Testing, and Data Analysis. Experienced in manual and API
+                testing, test case design, User Acceptance Testing (UAT), data
+                validation, and data cleaning through internship and academic projects.
+            </p>
 
-                <h2>
-                    Manual Testing | Quality Assurance | Software Testing | Data Analysis
-                </h2>
+            <div class="button-group">
+                <a href="#projects" class="btn">View My Projects</a>
 
-                <p>
-                    An Information Systems graduate passionate about
-                    software testing and data analysis. I enjoy
-                    identifying issues, exploring how applications work,
-                    and finding meaningful insights through data.
-                </p>
+                <a href="CV-Krisnia-QA.pdf"
+                   class="btn"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View CV - QA
+                </a>
 
-                <div class="button-group">
-
-                    <a href="#projects" class="btn">
-                        View My Projects
-                    </a>
-
-                    <a href="https://krisniasiahaan.github.io/Profil_Krisnia/CV-Krisnia-QA.pdf"
-                       class="btn outline"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                       CV - QA
-                    </a>
-
-                    <a href="https://krisniasiahaan.github.io/Profil_Krisnia/CV-Krisnia-Data-Analyst.pdf"
-                       class="btn outline"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        CV - Data Analyst
-                    </a>
-
-                </div>
-
+                <a href="CV-Krisnia-Data-Analyst.pdf"
+                   class="btn"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View CV - Data Analyst
+                </a>
             </div>
+        </div>
 
-            <img
-                src="Profil.jpeg"
-                alt="Krisnia Calysta Siahaan"
-                class="profile-photo"
-            >
-
+        <div class="hero-image">
+            <img src="Profil.jpeg"
+                 alt="Krisnia Calysta Siahaan"
+                 class="profile-photo">
         </div>
     </section>
 
     <!-- ABOUT -->
     <section class="about" id="about">
-
         <h2 class="section-title">About Me</h2>
 
-        <p>
-            I am an Information Systems graduate from Institut
-            Teknologi Del with a strong interest in Quality Assurance,
-            particularly Manual Testing, as well as Data Analysis.
-            I enjoy exploring how applications work, identifying
-            issues, and analyzing data to generate meaningful insights.
-        </p>
+        <div class="about-content">
+            <p>
+                I am an Information Systems graduate from Institut Teknologi Del
+                with an interest in Quality Assurance, Software Testing, and
+                Data Analysis. I have experience supporting application testing,
+                validating data, preparing testing documentation, and analyzing
+                data through internship and academic projects.
+            </p>
 
-        <p>
-            During my internship at PT Dayamitra Telekomunikasi Tbk
-            (Mitratel), I gained practical experience in data validation,
-            application support, operational reporting, and User
-            Acceptance Testing (UAT). I was also involved in preparing
-            various project and system documents, including Business
-            Requirements Documents (BRD), Minutes of Meeting (MoM),
-            Final Reports (LA), System Requirements Specifications
-            (SyRS), and Terms of Reference (TOR).
-        </p>
-
-        <p>
-            My interests in Quality Assurance include developing test
-            scenarios and test cases, performing manual and API testing,
-            identifying defects, and documenting testing results
-            through test reports and UAT documents. I am also interested
-            in Data Analysis, particularly data cleaning, validation,
-            processing, and visualization.
-        </p>
-
-        <p>
-            I am continuously developing my technical and analytical
-            skills and look forward to opportunities to learn, gain
-            experience, and contribute to projects in Quality Assurance
-            and Data Analysis.
-        </p>
-
-        <div class="info">
-
-            <div class="info-card">
-                <h3>Education</h3>
-                <p><strong>Bachelor of Information Systems</strong></p>
-                <p>Institut Teknologi Del</p>
-            </div>
-
-            <div class="info-card">
-                <h3>Quality Assurance</h3>
-                <p>Manual & API Testing</p>
-                <p>Test Case & Scenario Design</p>
-                <p>UAT & Testing Documentation</p>
-            </div>
-
-            <div class="info-card">
-                <h3>Data Analysis</h3>
-                <p>Data Validation & Cleaning</p>
-                <p>Data Processing</p>
-                <p>Data Visualization</p>
-            </div>
-
+            <p style="margin-top: 15px;">
+                I enjoy learning new technologies, solving problems, and
+                improving processes through structured and analytical approaches.
+            </p>
         </div>
-
     </section>
 
     <!-- EXPERIENCE -->
-    <section class="experience" id="experience">
-
+    <section id="experience">
         <h2 class="section-title">Work Experience</h2>
 
-        <div class="card">
-
+        <div class="experience-card">
             <h3>PMO Intern – Data Analysis & Application Support</h3>
+            <h4>PT Dayamitra Telekomunikasi Tbk (Mitratel)</h4>
 
-            <div class="date">
-                PT Dayamitra Telekomunikasi Tbk (Mitratel)
-                | June 2025 – August 2025
-            </div>
+            <p class="experience-date">
+                June 2025 – August 2025
+            </p>
 
             <ul>
-                <li>Performed data validation and quality checks on thousands of records.</li>
-                <li>Identified missing, duplicate, and inconsistent data using Microsoft Excel.</li>
-                <li>Prepared data reconciliation and mismatch reports to support data accuracy.</li>
-                <li>Supported application testing and User Acceptance Testing (UAT), including documenting test results and reporting identified issues.</li>
-                <li>Contributed to the preparation of project and system documentation, meeting notes, and operational reports.</li>
-                <li>Coordinated with team members regarding application improvements, testing progress, and findings.</li>
+                <li>
+                    Performed data validation and quality checks on operational
+                    datasets to identify missing, duplicate, and inconsistent records.
+                </li>
+
+                <li>
+                    Cleaned and reconciled data using Microsoft Excel and prepared
+                    mismatch reports to support data accuracy.
+                </li>
+
+                <li>
+                    Supported application testing and User Acceptance Testing (UAT)
+                    by preparing test scenarios, executing test cases, and documenting
+                    test results.
+                </li>
+
+                <li>
+                    Reported identified issues and coordinated with relevant team
+                    members for follow-up and retesting.
+                </li>
+
+                <li>
+                    Assisted in preparing operational reports and supporting
+                    documentation for PMO activities.
+                </li>
             </ul>
-
         </div>
-
     </section>
 
     <!-- SKILLS -->
     <section class="skills" id="skills">
-
         <h2 class="section-title">Technical Skills</h2>
 
-        <div class="skill-category">
-            <h3>Quality Assurance & Software Testing</h3>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Quality Assurance</h3>
+                <p>
+                    Manual Testing, Functional Testing, UI Testing,
+                    Test Scenario, Test Case, UAT, Retesting,
+                    Regression Testing, Bug Reporting.
+                </p>
+            </div>
 
-            <div class="skill-list">
-                <span class="skill">Manual Testing</span>
-                <span class="skill">Functional Testing</span>
-                <span class="skill">Test Scenario Design</span>
-                <span class="skill">Test Case Design</span>
-                <span class="skill">API Testing</span>
-                <span class="skill">User Acceptance Testing</span>
-                <span class="skill">Defect Identification</span>
-                <span class="skill">Defect Reporting</span>
-                <span class="skill">Retesting</span>
-                <span class="skill">Regression Testing</span>
-                <span class="skill">Postman</span>
-                <span class="skill">Katalon (Basic)</span>
+            <div class="skill-card">
+                <h3>API & Database Testing</h3>
+                <p>
+                    Postman, REST API Testing, SQL, MySQL,
+                    Data Validation, Database Testing.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Data Analysis</h3>
+                <p>
+                    Microsoft Excel, Python, Pandas, Data Cleaning,
+                    Data Validation, Exploratory Data Analysis.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Business Intelligence</h3>
+                <p>
+                    Power BI, Tableau, Data Visualization,
+                    Dashboard Development, Reporting.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Programming</h3>
+                <p>
+                    Python, Java, PHP, HTML, CSS,
+                    Basic JavaScript.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Tools & Documentation</h3>
+                <p>
+                    Trello, Microsoft Office, Katalon Studio,
+                    BRD, Test Documentation, UAT Report.
+                </p>
             </div>
         </div>
-
-        <div class="skill-category">
-            <h3>Testing & Project Documentation</h3>
-
-            <div class="skill-list">
-                <span class="skill">Test Report</span>
-                <span class="skill">UAT Documentation</span>
-                <span class="skill">BRD</span>
-                <span class="skill">SyRS</span>
-                <span class="skill">MoM</span>
-                <span class="skill">TOR</span>
-                <span class="skill">LA</span>
-                <span class="skill">STD</span>
-                <span class="skill">SDD</span>
-                <span class="skill">SUM</span>
-                <span class="skill">Microsoft Word</span>
-                <span class="skill">Microsoft PowerPoint</span>
-                <span class="skill">Trello</span>
-            </div>
-        </div>
-
-        <div class="skill-category">
-            <h3>Data Analysis & Visualization</h3>
-
-            <div class="skill-list">
-                <span class="skill">SQL / MySQL</span>
-                <span class="skill">Python</span>
-                <span class="skill">Microsoft Excel</span>
-                <span class="skill">Data Cleaning</span>
-                <span class="skill">Data Validation</span>
-                <span class="skill">Data Processing</span>
-                <span class="skill">Power BI</span>
-                <span class="skill">Tableau</span>
-            </div>
-        </div>
-
-        <div class="skill-category">
-            <h3>Programming & Other Tools</h3>
-
-            <div class="skill-list">
-                <span class="skill">Java</span>
-                <span class="skill">Python</span>
-                <span class="skill">Laravel</span>
-                <span class="skill">GitHub</span>
-            </div>
-        </div>
-
     </section>
 
     <!-- PROJECTS -->
-    <section class="projects" id="projects">
-
+    <section id="projects">
         <h2 class="section-title">Selected Projects</h2>
 
         <p class="section-subtitle">
-            Academic and practical projects related to software
-            testing, system development, and data analysis.
+            Academic and personal projects demonstrating my technical skills.
         </p>
 
-        <div class="project-grid">
+        <div class="projects-grid">
 
-            <div class="card">
+            <div class="project-card">
                 <h3>QA Testing Portfolio</h3>
+
                 <p>
-                    A collection of software testing documentation
-                    covering manual testing, API testing, database
-                    testing, and User Acceptance Testing (UAT).
+                    A collection of manual testing, API testing,
+                    database testing, and UAT documentation.
                 </p>
+
+                <a href="https://github.com/Krisniasiahaan/QA-Testing-Portfolio"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    View Project →
+                </a>
             </div>
 
-            <div class="card">
-                <h3>Healthcare Segmentation</h3>
+            <div class="project-card">
+                <h3>Healthcare Segmentation Analysis</h3>
+
                 <p>
-                    An academic data analysis project using
-                    K-Means clustering and Principal Component
-                    Analysis (PCA) for healthcare data segmentation.
+                    Applied K-Means clustering and Principal Component
+                    Analysis (PCA) to explore healthcare data patterns.
                 </p>
+
+                <a href="https://github.com/Krisniasiahaan"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    View GitHub →
+                </a>
             </div>
 
-            <div class="card">
+            <div class="project-card">
                 <h3>Global Healthcare ROI Dashboard</h3>
+
                 <p>
-                    A data visualization project using Tableau
-                    to explore healthcare return on investment
-                    through interactive visualizations.
+                    Developed a Tableau dashboard to present healthcare
+                    Return on Investment (ROI) data and insights.
                 </p>
+
+                <a href="https://github.com/Krisniasiahaan"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    View GitHub →
+                </a>
             </div>
 
-            <div class="card">
-                <h3>Del Corner Cafe</h3>
-                <p>
-                    An academic web application for equipment
-                    borrowing management developed using Laravel.
-                    API testing was performed with Postman.
-                </p>
-            </div>
+            <div class="project-card">
+                <h3>Del Corner Cafe Application</h3>
 
-            <div class="card">
-                <h3>AI Chatbot HKBP</h3>
                 <p>
-                    An academic project involving an AI chatbot
-                    concept, requirements exploration, and
-                    system analysis.
+                    Developed a Laravel-based equipment borrowing
+                    application and performed API testing using Postman.
                 </p>
-            </div>
 
-            <div class="card">
-                <h3>Customer Discovery Research</h3>
-                <p>
-                    Undergraduate research exploring the role
-                    of Generative AI in Customer Discovery
-                    Activities in Software Startups.
-                </p>
+                <a href="https://github.com/Krisniasiahaan"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    View GitHub →
+                </a>
             </div>
 
         </div>
-
     </section>
 
-    <!-- CV DOWNLOAD -->
+    <!-- CV -->
     <section class="cv-section" id="cv">
-
         <h2 class="section-title">Download My CV</h2>
 
         <p>
-            Explore my CVs to learn more about my background,
-            experience, and skills in Quality Assurance
-            and Data Analysis.
+            You can view or download my CV based on your recruitment needs.
         </p>
 
-        <div class="button-group">
-
-            <a href="https://krisniasiahaan.github.io/Profil_Krisnia/CV-Krisnia-QA.pdf"
+        <div class="button-group cv-buttons">
+            <a href="CV-Krisnia-QA.pdf"
                class="btn"
                target="_blank"
                rel="noopener noreferrer">
-                Download CV - Quality Assurance
+                View CV - QA
             </a>
 
-            <a href="https://krisniasiahaan.github.io/Profil_Krisnia/CV-Krisnia-Data-Analyst.pdf"
-               class="btn outline"
+            <a href="CV-Krisnia-Data-Analyst.pdf"
+               class="btn"
                target="_blank"
                rel="noopener noreferrer">
-                Download CV - Data Analyst
+                View CV - Data Analyst
             </a>
-
         </div>
-
     </section>
 
-    <!-- EDUCATION & CERTIFICATIONS -->
-    <section class="certifications" id="certifications">
-
+    <!-- EDUCATION -->
+    <section class="education" id="education">
         <h2 class="section-title">Education & Certifications</h2>
 
-        <div class="card">
+        <div class="education-card">
             <h3>Institut Teknologi Del</h3>
-            <p>Bachelor of Information Systems</p>
-            <div class="date">2022 – 2026</div>
-        </div>
 
-        <div class="card">
-            <h3>Associate Data Scientist (Ilmuwan Data Muda)</h3>
-            <p>National Professional Certification Agency (BNSP)</p>
-            <div class="date">December 2025 – December 2028</div>
-        </div>
-
-        <div class="card">
-            <h3>SQL (Intermediate)</h3>
-            <p>HackerRank</p>
-            <div class="date">January 2026</div>
-        </div>
-
-        <div class="card">
-            <h3>Data Science Introduction</h3>
-            <p>MySkill</p>
-        </div>
-
-        <div class="card">
-            <h3>Applied Statistics</h3>
-            <p>MySkill</p>
-        </div>
-
-        <div class="card">
-            <h3>Data Analyst Fundamentals</h3>
-            <p>MySkill</p>
-        </div>
-
-        <div class="card">
-            <h3>Gemini for Works – Data Implementor & Technical Implementor</h3>
-            <p>Kihajar.id</p>
-            <div class="date">Issued October 2026</div>
-        </div>
-
-        <div class="card">
-            <h3>Presenter – 4th International Student Conference 2025</h3>
-            <p>Universitas Bhinneka Nusantara (UBHINUS)</p>
-            <div class="date">Issued December 2025</div>
             <p>
-                Credential ID:
-                1035a/KGKP.10/UBHINUS/XII/2025
+                Bachelor's Degree in Information Systems
+            </p>
+
+            <p>
+                2022 – 2026
+            </p>
+
+            <hr style="border: 0; border-top: 1px solid #DCE5EE; margin: 20px 0;">
+
+            <h3>Certifications</h3>
+
+            <p>
+                BNSP – Associate Data Scientist (Ilmuwan Data Muda)
+            </p>
+
+            <p>
+                December 2025 – December 2028
+            </p>
+
+            <p>
+                TOEFL ITP – Score: 520
             </p>
         </div>
-
-        <div class="card">
-            <h3>TOEFL ITP – Level 1 Certificate of Achievement</h3>
-            <p>Score: 520</p>
-            <p>Test Organizer: Institut Teknologi Del</p>
-            <div class="date">July 2, 2026</div>
-        </div>
-
     </section>
 
     <!-- CONTACT -->
-    <section class="contact" id="contact">
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
 
-        <h2 class="section-title">Let's Connect!</h2>
+        <div class="contact-content">
+            <p>
+                Feel free to contact me for professional opportunities,
+                collaboration, or further information.
+            </p>
 
-        <p>
-            I am open to opportunities in Manual Testing,
-            Quality Assurance, Data Analysis, and related
-            IT fields.
-        </p>
+            <div class="contact-links">
+                <a href="mailto:krisniacalysta@gmail.com">
+                    Email
+                </a>
 
-        <div class="button-group">
+                <a href="https://linkedin.com/in/krisniacalysta"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn
+                </a>
 
-            <a class="btn"
-               href="mailto:krisniacalysta@gmail.com?subject=Portfolio%20Inquiry">
-                Email Me
-            </a>
-
-            <a class="btn"
-               href="https://linkedin.com/in/krisniacalysta"
-               target="_blank"
-               rel="noopener noreferrer">
-                LinkedIn
-            </a>
-
-            <a class="btn"
-               href="https://github.com/Krisniasiahaan"
-               target="_blank"
-               rel="noopener noreferrer">
-                GitHub
-            </a>
-
+                <a href="https://github.com/Krisniasiahaan"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub
+                </a>
+            </div>
         </div>
-
     </section>
 
     <!-- FOOTER -->
     <footer>
-        <p>© 2026 Krisnia Calysta Siahaan. All Rights Reserved.</p>
-        <p>Built with passion for technology and continuous learning.</p>
+        <p>
+            © 2026 Krisnia Calysta Siahaan. All Rights Reserved.
+        </p>
     </footer>
 
-    <!-- NAVIGATION SCRIPT -->
+    <!-- MOBILE MENU SCRIPT -->
     <script>
         const menuToggle = document.getElementById("menuToggle");
         const navMenu = document.getElementById("navMenu");
 
-        // Open and close dropdown
         menuToggle.addEventListener("click", function () {
-            const isOpen = navMenu.classList.toggle("active");
+            navMenu.classList.toggle("active");
 
-            menuToggle.setAttribute("aria-expanded", isOpen);
-            menuToggle.setAttribute(
-                "aria-label",
-                isOpen ? "Close navigation menu" : "Open navigation menu"
-            );
+            const isExpanded = navMenu.classList.contains("active");
+            menuToggle.setAttribute("aria-expanded", isExpanded);
         });
 
-        // Close menu after selecting a navigation link
         document.querySelectorAll(".nav-menu a").forEach(function (link) {
             link.addEventListener("click", function () {
                 navMenu.classList.remove("active");
                 menuToggle.setAttribute("aria-expanded", "false");
-                menuToggle.setAttribute("aria-label", "Open navigation menu");
             });
         });
 
-        // Close menu when clicking outside
         document.addEventListener("click", function (event) {
-            if (
-                !menuToggle.contains(event.target) &&
-                !navMenu.contains(event.target)
-            ) {
+            if (!menuToggle.contains(event.target) &&
+                !navMenu.contains(event.target)) {
                 navMenu.classList.remove("active");
                 menuToggle.setAttribute("aria-expanded", "false");
-                menuToggle.setAttribute("aria-label", "Open navigation menu");
             }
         });
 
-        // Close menu with Escape key
         document.addEventListener("keydown", function (event) {
             if (event.key === "Escape") {
                 navMenu.classList.remove("active");
                 menuToggle.setAttribute("aria-expanded", "false");
-                menuToggle.setAttribute("aria-label", "Open navigation menu");
-                menuToggle.focus();
             }
         });
     </script>
