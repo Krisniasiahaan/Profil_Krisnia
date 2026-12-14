@@ -226,7 +226,7 @@
             margin-bottom: 15px;
         }
 
-        /* ABOUT INFO CARDS */
+        /* ABOUT INFO BUTTON CARDS */
         .info {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
@@ -235,30 +235,40 @@
         }
 
         .info-card {
-            background: white;
+            background: linear-gradient(145deg, #FFFFFF, #EAF1F7);
             padding: 25px;
             border-radius: 13px;
-            border: 1px solid var(--border);
-            box-shadow: 0 5px 12px rgba(20, 45, 78, 0.10);
+            border: 1px solid #CFDDEB;
+            box-shadow: 0 5px 15px rgba(20, 45, 78, 0.12);
             transition: all 0.3s ease;
             cursor: pointer;
         }
 
         .info-card:hover {
+            background: linear-gradient(135deg, #142D4E, #315D85);
             transform: translateY(-6px);
-            box-shadow: 0 12px 25px rgba(20, 45, 78, 0.16);
-            border-color: var(--primary);
+            box-shadow: 0 12px 25px rgba(20, 45, 78, 0.22);
+            border-color: #527A9D;
         }
 
         .info-card h3 {
-            color: var(--navy);
+            color: #142D4E;
             font-size: 17px;
             margin-bottom: 12px;
+            transition: color 0.3s ease;
         }
 
         .info-card p {
+            color: #52677D;
             font-size: 14px;
             margin: 5px 0;
+            transition: color 0.3s ease;
+        }
+
+        .info-card:hover h3,
+        .info-card:hover p,
+        .info-card:hover strong {
+            color: #FFFFFF;
         }
 
         /* EXPERIENCE & GENERAL CARDS */
@@ -438,7 +448,7 @@
             }
         }
 
-        /* ACCESSIBILITY: REDUCED MOTION */
+        /* ACCESSIBILITY */
         @media (prefers-reduced-motion: reduce) {
             *,
             *::before,
@@ -517,7 +527,6 @@
 
             </div>
 
-            <!-- PROFILE PHOTO -->
             <img
                 src="Profil.jpeg"
                 alt="Krisnia Calysta Siahaan"
@@ -567,7 +576,6 @@
             and Data Analysis.
         </p>
 
-        <!-- ABOUT INFO BUTTON CARDS -->
         <div class="info">
 
             <div class="info-card">
@@ -840,7 +848,6 @@
             Education & Certifications
         </h2>
 
-        <!-- EDUCATION -->
         <div class="card">
 
             <h3>Institut Teknologi Del</h3>
@@ -853,7 +860,6 @@
 
         </div>
 
-        <!-- PROFESSIONAL CERTIFICATION -->
         <div class="card">
 
             <h3>Associate Data Scientist (Ilmuwan Data Muda)</h3>
@@ -866,7 +872,6 @@
 
         </div>
 
-        <!-- TECHNICAL CERTIFICATIONS -->
         <div class="card">
 
             <h3>SQL (Intermediate)</h3>
@@ -915,7 +920,6 @@
 
         </div>
 
-        <!-- CONFERENCE & ACHIEVEMENT -->
         <div class="card">
 
             <h3>Presenter – 4th International Student Conference 2025</h3>
@@ -933,7 +937,6 @@
 
         </div>
 
-        <!-- ENGLISH PROFICIENCY -->
         <div class="card">
 
             <h3>TOEFL ITP – Level 1 Certificate of Achievement</h3>
